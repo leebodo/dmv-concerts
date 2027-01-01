@@ -8,7 +8,7 @@
 
         <link rel="preconnect" href="https://cdn.intergient.com">
         <link rel="preconnect" href="https://securepubads.g.doubleclick.net">
-        <script src="https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Ftheneedledrop.com%2Floved-list%2F2026%2F&amp;ref=&amp;_it=amazon&amp;partner_id=403"></script><script type="text/javascript" async="" src="//carbon-cdn.ccgateway.net/script?id=theneedledrop.com&amp;parentId=5bb3e20859"></script><script async="" src="https://c.amazon-adsystem.com/aax2/apstag.js" id="pw_aps_tag"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-NH85T9M4M1&amp;cx=c&amp;gtm=4e6cg1"></script><script data-cfasync="false">
+        <script src="https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Ftheneedledrop.com%2Floved-list%2F2026%2F&amp;ref=&amp;_it=amazon&amp;partner_id=403"></script><script type="text/javascript" async="" src="//carbon-cdn.ccgateway.net/script?id=theneedledrop.com&amp;parentId=5bb3e20859"></script><script async="" src="https://c.amazon-adsystem.com/aax2/apstag.js" id="pw_aps_tag"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-NH85T9M4M1&amp;cx=c&amp;gtm=4e6ch0h2"></script><script data-cfasync="false">
         window.ramp = window.ramp || {};
         window.ramp.que = window.ramp.que || [];
         </script>
@@ -107,7 +107,7 @@
             }
         }());
     </script>
-    <link rel="stylesheet" type="text/css" href="/assets/css/bundle.css?v=NABviurxmIYwCxge">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bundle.css?v=DeLoiXw_icdjfYqy">
 
     <script>
         /* The script for calculating the color contrast has been taken from
@@ -122,7 +122,7 @@
 
         document.documentElement.classList.add(`has-${textColor}-text`);
 
-    </script>
+    </script><script async="" src="https://cdn.intergient.com/pageos/V.20261228.1/boot.js"></script>
 
 
 
@@ -477,11 +477,65 @@ Swans">
     });
 }());
 </script>
+    <script>
+(function () {
+    if (!('onpagereveal' in window)) return;
+    var CARD = { photo: '.tnd_pic .blog__image img', headline: 'h3', writer: '.tnd_by', label: '.tnd_label a', score: '.tnd_pic .tnd_score' };
+    var PAGE = { photo: '.gh-article-image img, .tnd_spot', headline: '.tnd_title', writer: '.post_top_format .tnd_by', label: '.tnd_mid > a', score: '.tnd_mid .tnd_score', credit: '.gh-article-image figcaption' };
+    var tapped, KEY = 'tnd-card-open';
+    function path(url) { return new URL(url, location.href).pathname; }
+    function save(value) { try { value ? sessionStorage.setItem(KEY, value) : sessionStorage.removeItem(KEY); } catch (e) {} }
+    function saved() { try { return sessionStorage.getItem(KEY); } catch (e) {} }
+    function seen(el) { var b = el.getBoundingClientRect(); return b.width && b.bottom > 0 && b.top < innerHeight; }
+    function name(root, parts, done) {
+        var used = [], holder = root && root.querySelector('.tnd_article--video .post_title_holder'), spot;
+        if (holder) { // the place of the video, which may not be there yet
+            spot = document.createElement('i');
+            spot.className = 'tnd_spot';
+            holder.appendChild(spot);
+        }
+        Object.keys(parts).forEach(function (key) {
+            var el = root && root.querySelector(parts[key]);
+            if (el && seen(el)) { el.style.viewTransitionName = 'tnd-' + key; used.push(el); }
+        });
+        function end() { used.forEach(function (el) { el.style.viewTransitionName = ''; }); if (spot) spot.remove(); }
+        done.then(end, end);
+        return used.length;
+    }
+    function cardFor(where) {
+        return [].filter.call(document.querySelectorAll('.blog__item'), function (card) {
+            var link = card.querySelector('h3 a');
+            return link && path(link.href) === where && seen(card);
+        })[0];
+    }
+    document.addEventListener('click', function (e) {
+        var link = e.target.closest && e.target.closest('.blog__image a, .blog__item h3 a');
+        tapped = link && link.closest('.blog__item') && { card: link.closest('.blog__item'), to: path(link.href) };
+    }, true);
+    addEventListener('pageswap', function (e) {
+        var to = e.activation && e.activation.entry && e.activation.entry.url && path(e.activation.entry.url);
+        var back = e.activation && e.activation.navigationType === 'traverse' && document.querySelector('.tnd_article .tnd_mid');
+        save('');
+        if (!e.viewTransition) return;
+        if (tapped && (!to || to === tapped.to)) { save('open ' + tapped.to); if (document.activeElement) document.activeElement.blur(); name(tapped.card, CARD, e.viewTransition.finished); }
+        else if (back && scrollY < innerHeight / 2) { save('back ' + location.pathname); name(document, PAGE, e.viewTransition.finished); }
+        else e.viewTransition.skipTransition();
+        tapped = null;
+    });
+    addEventListener('pagereveal', function (e) {
+        var job = (saved() || '').split(' ');
+        save('');
+        if (!e.viewTransition) return;
+        if (job[0] === 'open' && job[1] === location.pathname) name(document, PAGE, e.viewTransition.finished);
+        else if (job[0] !== 'back' || !name(cardFor(job[1]), CARD, e.viewTransition.finished)) e.viewTransition.skipTransition();
+    });
+})();
+</script>
     <script type="speculationrules">
     {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/ghost/*"}},{"not":{"href_matches":"/members/*"}},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
     </script>
 
-<script async="" src="https://cdn.intergient.com/pageos/V.20261228.1/boot.js"></script><style>.fluidvids {width: 100%; max-width: 100%; position: relative;}.fluidvids-item {position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;}</style><script type="text/javascript" async="" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js?network-code=154013155"></script><script type="text/javascript" async="" src="https://cdn.intergient.com/prebid/prebid.92714df5005a485c9eda.js"></script><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js" async="" fetchpriority="high"></script><script async="" fetchpriority="high" src="https://fundingchoicesmessages.google.com/i/154013155?ers=3"></script><script type="text/javascript" src="//cdn.intergient.com/pageos/V.20261228.1/pageos.js" async=""></script><link rel="stylesheet" href="https://config.playwire.com/1025100/v2/websites/75114/styles.css"><script type="text/javascript" async="" src="https://solutions.cdn.optable.co/playwire/sdk.js" data-optable-sdk="true"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxUZ9d420UgxvEBizRtIAm0bLTMNJLkaOBnygJ1IE17oLalBpWyvmY9dWjh2K5R6UxhOc9b9YPz_lMmOK4QfTJlG-u6BtgjMQ2k1EwVy9ztwxIDWTAVpNGBUg_JSbdCB1DWz_o8AZA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4NzUwMDkyLDI3MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVuZWVkbGVkcm9wLmNvbS9sb3ZlZC1saXN0LzIwMjYvIixudWxsLFtbOCwiQTd3cElCMWFxNm8iXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsNTE1XV1dIl0sWzM1LCIxNzk4NzUwMDkxIl0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d"></script><script type="text/javascript">!function(a,l,b,c,k,s,t,g,A){a.CustomerConnectAnalytics=k,a[k]=a[k]||function(){ (a[k].q=a[k].q||[]).push(arguments)},g=l.createElement(b),A=l.getElementsByTagName(b)[0],g.type="text/javascript",g.async=!0,g.src=c+"?id="+s+"&parentId="+t,A.parentNode.insertBefore(g,A) }(window,document,"script","//carbon-cdn.ccgateway.net/script","cca",window.location.hostname,"5bb3e20859");</script><script type="text/javascript" src="https://ps.eyeota.net/pixel?pid=m51mh00&amp;t=ajs&amp;uid=user_8e6f15f5-a77b-42b6-8f86-2235c59f8234_1798750091096" async="" defer=""></script><script type="text/javascript" src="https://tags.crwdcntrl.net/lt/c/17138/sync.min.js" async="" id="lotameScript"></script><script src="https://config.aps.amazon-adsystem.com/configs/bd056b42-51db-43ce-9a8e-3b11319b5d1f" type="text/javascript" async="async"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxX8eXkuATjTNTZdbQ-IcCPU0pw0bE9ekLRMGj3x3Kazi4vRWwLwUNgg2FL35OBX6sMS9Co2hF7TC_BVLLeQuvVSQiWjGQL2LsiN-a4Z830ikKk_wI0jOGl1O8vXR8EC4h1OhFQXcw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4NzUwMDkyLDQyNjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsOV0sbnVsbCwyLG51bGwsImVuIl0sImh0dHBzOi8vdGhlbmVlZGxlZHJvcC5jb20vbG92ZWQtbGlzdC8yMDI2LyIsbnVsbCxbWzgsIkE3d3BJQjFhcTZvIl0sWzksImVuLVVTIl0sWzE4LCJbW1tudWxsLDUxNV1dXSJdLFszNSwiMTc5ODc1MDA5MSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ"></script><script src="//cdn.id5-sync.com/api/1.0/id5-api.js"></script><script src="https://tags.crwdcntrl.net/lt/c/16576/sync.min.js"></script><script src="//secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js"></script><script src="https://tag.durationmedia.net/pubs/1000296/dm.js" id="dm-script"></script></head>
+<script type="text/javascript" async="" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js?network-code=154013155"></script><script type="text/javascript" async="" src="https://cdn.intergient.com/prebid/prebid.92714df5005a485c9eda.js"></script><style>.fluidvids {width: 100%; max-width: 100%; position: relative;}.fluidvids-item {position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;}</style><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js" async="" fetchpriority="high"></script><script async="" fetchpriority="high" src="https://fundingchoicesmessages.google.com/i/154013155?ers=3"></script><script type="text/javascript" src="//cdn.intergient.com/pageos/V.20261228.1/pageos.js" async=""></script><link rel="stylesheet" href="https://config.playwire.com/1025100/v2/websites/75114/styles.css"><script type="text/javascript" async="" src="https://solutions.cdn.optable.co/playwire/sdk.js" data-optable-sdk="true"></script><script type="text/javascript" src="https://tags.crwdcntrl.net/lt/c/17138/sync.min.js" async="" id="lotameScript"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxWMuugiiwhtt44GJwAXlEXJhV2N7lt096uPuW3gFsYvjnl9xOuE743Z7t2jtaZsAN2HUVTmT5Tb5Oie50P0BMdLuzRkSz7F34qrzQQd0OQTF0rTpp2x0LhIUNU-P2hpT236cpNcTA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4ODM3ODQyLDc2NTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVuZWVkbGVkcm9wLmNvbS9sb3ZlZC1saXN0LzIwMjYvIixudWxsLFtbOCwiQTd3cElCMWFxNm8iXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsNDE2XV1dIl0sWzM1LCIxNzk4ODM3ODQxIl0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d"></script><script type="text/javascript">!function(a,l,b,c,k,s,t,g,A){a.CustomerConnectAnalytics=k,a[k]=a[k]||function(){ (a[k].q=a[k].q||[]).push(arguments)},g=l.createElement(b),A=l.getElementsByTagName(b)[0],g.type="text/javascript",g.async=!0,g.src=c+"?id="+s+"&parentId="+t,A.parentNode.insertBefore(g,A) }(window,document,"script","//carbon-cdn.ccgateway.net/script","cca",window.location.hostname,"5bb3e20859");</script><script type="text/javascript" src="https://ps.eyeota.net/pixel?pid=m51mh00&amp;t=ajs&amp;uid=user_d07459e7-7cc3-4bf8-931d-9ade40926851_1798837841576" async="" defer=""></script><script src="https://config.aps.amazon-adsystem.com/configs/bd056b42-51db-43ce-9a8e-3b11319b5d1f" type="text/javascript" async="async"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxWk7pWeXEHnFCGEjNKZ2h8lIFQ83BQ1Ac3gxhoh0Qpkx9B-t7QGW5BJiFKiQqzaX5phugg4ONuQQwt3VfBAu2z6D-QxGoT_jhpV87wxHFiRgLVCUJK_mKn4e674ZUALmzB_9Pwsww==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4ODM3ODQyLDkwOTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsOV0sbnVsbCwyLG51bGwsImVuIl0sImh0dHBzOi8vdGhlbmVlZGxlZHJvcC5jb20vbG92ZWQtbGlzdC8yMDI2LyIsbnVsbCxbWzgsIkE3d3BJQjFhcTZvIl0sWzksImVuLVVTIl0sWzE4LCJbW1tudWxsLDQxNl1dXSJdLFszNSwiMTc5ODgzNzg0MSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ"></script><script src="//cdn.id5-sync.com/api/1.0/id5-api.js"></script><script src="https://tags.crwdcntrl.net/lt/c/16576/sync.min.js"></script><script src="//secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js"></script><script src="https://tag.durationmedia.net/pubs/1000296/dm.js" id="dm-script"></script></head>
 <body class="post-template tag-loved-list">
     <div class="tnd_link_reveal_cover" aria-hidden="true"></div>
 
@@ -605,8 +659,6 @@ Swans">
     <div class="xoxo_fn_header">
         <div class="container">
             <div class="header_top">
-                <span class="wing_left"></span>
-                <span class="wing_right"></span>
                 <!-- Social List -->
                 <div class="social">
                     <div class="xoxo_fn_social_list">
@@ -684,7 +736,6 @@ Swans">
             <div class="header_bottom">
                 <div class="bottom_fixer">
                     <div class="xoxo_fn_nav main_nav">
-                        <span class="wing"></span>
                         <div class="menu">
                             <div class="menu-main-menu-container ">
                                     <ul id="menu-main-menu" class="xoxo_fn_main_nav" role="menu">
@@ -908,7 +959,8 @@ Swans">
                                             
 
                                             <div class="single__content tnd_article post tag-loved-list no-image">
-                                                <div class="post_top_format"></div>
+                                                <div class="post_top_format">
+</div>
                                                 <div class="post_title_holder">
                                                     <h1 class="tnd_title">Loved List 2026</h1>
 <nav class="tnd_pills" aria-label="Other years">
@@ -1070,17 +1122,17 @@ Swans">
                 </ul>
                 <h3 class="tnd_card__sub">Browse reviews by score</h3>
                 <ul class="tnd_byscore">
-                    <li><a class="is-top" href="https://theneedledrop.com/1010/">10</a></li>
-                    <li><a class="is-top" href="https://theneedledrop.com/910/">9</a></li>
-                    <li><a class="is-top" href="https://theneedledrop.com/810/">8</a></li>
-                    <li><a href="https://theneedledrop.com/710/">7</a></li>
-                    <li><a href="https://theneedledrop.com/610/">6</a></li>
-                    <li><a href="https://theneedledrop.com/510/">5</a></li>
-                    <li><a href="https://theneedledrop.com/410/">4</a></li>
-                    <li><a href="https://theneedledrop.com/310/">3</a></li>
-                    <li><a href="https://theneedledrop.com/210/">2</a></li>
-                    <li><a href="https://theneedledrop.com/110/">1</a></li>
-                    <li><a href="https://theneedledrop.com/010/">0</a></li>
+                    <li><a class="is-top" href="https://theneedledrop.com/album-reviews/#score=10">10</a></li>
+                    <li><a class="is-top" href="https://theneedledrop.com/album-reviews/#score=9">9</a></li>
+                    <li><a class="is-top" href="https://theneedledrop.com/album-reviews/#score=8">8</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=7">7</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=6">6</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=5">5</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=4">4</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=3">3</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=2">2</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=1">1</a></li>
+                    <li><a href="https://theneedledrop.com/album-reviews/#score=0">0</a></li>
                 </ul>
                 <h3 class="tnd_card__sub">More to read</h3>
                 <ul class="tnd_more">
@@ -1187,7 +1239,7 @@ Swans">
                 </div>
             </nav>
 
-            <p class="tnd_footer__legal">© 2026 The Needle Drop. Part of <a href="https://lg.media" target="_blank" rel="noopener">LG Media</a>. Hosted on <a href="https://m.do.co/c/3d89eb93a3d7" target="_blank" rel="noopener">DigitalOcean</a>.</p>
+            <p class="tnd_footer__legal">© 2027 The Needle Drop. Part of <a href="https://lg.media" target="_blank" rel="noopener">LG Media</a>. Hosted on <a href="https://m.do.co/c/3d89eb93a3d7" target="_blank" rel="noopener">DigitalOcean</a>.</p>
         </div>
     </div>
 </footer>
@@ -1198,7 +1250,7 @@ Swans">
 <!--================= Scroll to Top End =================-->
 
 
-<script defer="" src="/assets/js/bundle.js?v=4ym1O3EGwCNqwurZ"></script>
+<script defer="" src="/assets/js/bundle.js?v=FVMsNDDF1-fkfSUt"></script>
 
 <script data-cfasync="false" async="" src="//cdn.intergient.com/ramp_core.js"></script>
 
@@ -1267,4 +1319,4 @@ Swans">
 
 
 
-<iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="1358a43a97753b" width="0" height="0" src="about:blank" name="__pb_locator__" style="display: none; height: 0px; width: 0px; border: 0px;"></iframe><iframe name="googlefcPresent" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><div id="adBanner" class="adLeaderboard adBanner leaderboard_ad" style="background-color: transparent; height: 10px; width: 10px; position: fixed; bottom: -100px; left: -100px;">&nbsp;</div><iframe id="pw_user_data" src="https://cdn.intergient.com/pageos/V.20261228.1/iframe/iframe.html" style="display: none; height: 0px; width: 0px; position: fixed; bottom: -99999px;"></iframe><iframe name="__tcfapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><div class="adc728 ad--top banner-125 footerAdUnit ad-container-bottom" style="width: 1px; height: 1px; position: absolute; left: -10000px; top: -10000px;"></div></body></html>
+<iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="194f49b34cafd6" width="0" height="0" src="about:blank" name="__pb_locator__" style="display: none; height: 0px; width: 0px; border: 0px;"></iframe><iframe name="googlefcPresent" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><div id="adBanner" class="adLeaderboard adBanner leaderboard_ad" style="background-color: transparent; height: 10px; width: 10px; position: fixed; bottom: -100px; left: -100px;">&nbsp;</div><iframe id="pw_user_data" src="https://cdn.intergient.com/pageos/V.20261228.1/iframe/iframe.html" style="display: none; height: 0px; width: 0px; position: fixed; bottom: -99999px;"></iframe><iframe name="__tcfapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><script src="https://script-api.ccgateway.net/1/userId" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/launcher/2/user.js" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/launcher/6/api.js" type="text/javascript" async=""></script><div class="ibt-top-ad ad_300x500 channel_ad_2016 dfp-ads-embedded mt_adv_v" style="width: 1px; height: 1px; position: absolute; left: -10000px; top: -9998px;"></div><script src="https://script-api.ccgateway.net/setUser?parent=5bb3e20859&amp;site=theneedledrop.com&amp;ccuid=61ed098e-b7d0-4784-9f2b-69d0a89623eb&amp;ccsid=8d926498-fdad-475c-bd2e-e8adfac12c2e" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/bundle?id=theneedledrop.com&amp;parentId=5bb3e20859" type="text/javascript" async=""></script><script src="https://a.ad.gt/api/v1/u/matches/403?_it=amazon"></script></body></html>
