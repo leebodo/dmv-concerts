@@ -1,14 +1,22 @@
-<!DOCTYPE html><html lang="en" class="has-light-text"><head>
+<!DOCTYPE html><html lang="en" class="has-light-text tnd_selectable"><head>
 
-    <title>Loved List 2025</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Loved List 2025</title>
+                <meta name="description" content="Anthony’s 8/10+ Albums
+
+Annahstasia - Tether
+Agriculture - The Spiritual Sound
+Navy Blue - The Sword &amp; the Soaring
+De La Soul - Cabin in the Sky
+Oneohtrix Point Never -">
+                
 
     <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/montserrat-latin.woff2" crossorigin="">
 
         <link rel="preconnect" href="https://cdn.intergient.com">
         <link rel="preconnect" href="https://securepubads.g.doubleclick.net">
-        <script src="https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Ftheneedledrop.com%2Floved-list%2F2025%2F&amp;ref=&amp;_it=amazon&amp;partner_id=403"></script><script type="text/javascript" async="" src="//carbon-cdn.ccgateway.net/script?id=theneedledrop.com&amp;parentId=5bb3e20859"></script><script async="" src="https://c.amazon-adsystem.com/aax2/apstag.js" id="pw_aps_tag"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-NH85T9M4M1&amp;cx=c&amp;gtm=4e6ch0h2"></script><script data-cfasync="false">
+        <script src="https://cdn.hadronid.net/hadron.js?url=https%3A%2F%2Ftheneedledrop.com%2Floved-list%2F2025%2F&amp;ref=&amp;_it=amazon&amp;partner_id=403"></script><script type="text/javascript" async="" src="//carbon-cdn.ccgateway.net/script?id=theneedledrop.com&amp;parentId=5bb3e20859"></script><script async="" src="https://c.amazon-adsystem.com/aax2/apstag.js" id="pw_aps_tag"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-NH85T9M4M1&amp;cx=c&amp;gtm=4e6cg1"></script><script data-cfasync="false">
         window.ramp = window.ramp || {};
         window.ramp.que = window.ramp.que || [];
         </script>
@@ -31,6 +39,8 @@
             );
         </script>
     
+
+    <link rel="preload" as="font" type="font/woff2" media="(min-width: 1041px)" href="/assets/fonts/work-sans-latin.woff2" crossorigin="">
 
     <style>
         :root {
@@ -107,7 +117,7 @@
             }
         }());
     </script>
-    <link rel="stylesheet" type="text/css" href="/assets/css/bundle.css?v=DeLoiXw_icdjfYqy">
+    <link rel="stylesheet" type="text/css" href="/assets/css/bundle.css?v=80E-NKedGkadGJvt">
 
     <script>
         /* The script for calculating the color contrast has been taken from
@@ -122,7 +132,7 @@
 
         document.documentElement.classList.add(`has-${textColor}-text`);
 
-    </script>
+    </script><script async="" src="https://cdn.intergient.com/pageos/V.20261228.1/boot.js"></script>
 
 
 
@@ -213,7 +223,7 @@ Mon Laferte - FEMME">
 }
     </script>
 
-    <meta name="generator" content="Ghost 6.82">
+    <meta name="generator" content="Ghost 6.85">
     <link rel="alternate" type="application/rss+xml" title="The Needle Drop" href="https://theneedledrop.com/rss/">
     <style id="gh-members-styles">.gh-post-upgrade-cta-content,
 .gh-post-upgrade-cta {
@@ -293,7 +303,7 @@ Mon Laferte - FEMME">
   gtag('js', new Date());
 
   gtag('config', 'G-2V42KWS89Z');
-</script><script async="" src="https://cdn.intergient.com/pageos/V.20261228.1/boot.js"></script>
+</script>
 
 <script>
      document.addEventListener("DOMContentLoaded", function() {
@@ -321,6 +331,22 @@ Mon Laferte - FEMME">
                 newDiv.setAttribute('data-provider-name', 'YouTube');
                 newDiv.innerHTML = `<iframe src="${newSrc}" height="480" width="854" scrolling="no" frameborder="0" allowfullscreen></iframe>`;
 
+                // Imported reviews can contain article copy inside the video wrapper.
+                // Keep those nodes beside this player, before any following copy or video.
+                if (targetDiv.matches('.post_c_in > .intrinsic > .embed-block-wrapper > .sqs-video-wrapper')) {
+                    var copy = document.createDocumentFragment();
+                    // A few imports nest one more video wrapper around the article text.
+                    targetDiv.querySelectorAll('p, blockquote, h3').forEach(function (node) {
+                        var parent = node.parentElement;
+                        if (parent === targetDiv ||
+                            (parent.matches('.embed-block-wrapper > .sqs-video-wrapper') &&
+                             parent.parentElement.parentElement === targetDiv)) {
+                            copy.appendChild(node);
+                        }
+                    });
+                    if (copy.hasChildNodes()) targetDiv.after(copy);
+                }
+
                 // Replace the old div with the new div
                 targetDiv.parentNode.replaceChild(newDiv, targetDiv);
 
@@ -343,7 +369,92 @@ Mon Laferte - FEMME">
 
 <!-- Meta tag -->
 <meta name="facebook-domain-verification" content="n1nm2i046v2kse2yuucs9skcrq1ysk">
-        <template id="tnd-late-scripts"><meta name="generator" content="Ghost 6.82">
+    
+    <script>
+(function () {
+    document.documentElement.classList.add('tnd_selectable');
+    var startX, startY;
+    document.addEventListener('pointerdown', function (e) {
+        startX = e.clientX;
+        startY = e.clientY;
+    }, {passive: true});
+    document.addEventListener('click', function (e) {
+        var text = e.target.closest && e.target.closest('.blog__item .desc');
+        if (!text || e.defaultPrevented || e.target.closest('a, button, input, select, textarea, [role="button"], [contenteditable]')) return;
+        // A drag ending between lines can collapse the selection and still fire a click.
+        if (e.detail && Math.hypot(e.clientX - startX, e.clientY - startY) > 8) return;
+        var selection = window.getSelection();
+        if (selection && !selection.isCollapsed && selection.containsNode(text, true)) return;
+        var link = text.closest('.blog__item').querySelector('h3 a');
+        if (link) link.dispatchEvent(new MouseEvent('click', e));
+    });
+
+    // Keep a small rolling set of cover sizes so visiting another feed or
+    // page of results doesn't erase the one Back will restore.
+    var key = 'tnd-feed-ratios';
+    function sizes() {
+        try { return JSON.parse(sessionStorage.getItem(key)) || {}; } catch (e) { return {}; }
+    }
+    function source(img) {
+        // Ghost uses different fallback sizes on the card and the article.
+        return img.src.replace(/\/size\/w\d+(?:\/format\/webp)?\//, '/');
+    }
+
+    // The browser can reveal the article before the rest of the HTML arrives.
+    // Use the card's proportions inside the two 4px borders until the photo loads.
+    function reserveCover() {
+        var img = document.querySelector('.tnd_article .gh-article-image img');
+        if (!img) return;
+        window.removeEventListener('pagereveal', reserveCover);
+        document.removeEventListener('readystatechange', reserveCover);
+        if (img.naturalWidth) return;
+        var ratio = sizes()[source(img)];
+        if (ratio > 0) {
+            img.style.height = 'calc((100cqw - 8px) / ' + ratio + ' + 8px)';
+            img.addEventListener('load', function () { img.style.height = ''; }, {once: true});
+        }
+        // If the optimized version fails, try the regular src once.
+        function fallback() { img.removeAttribute('srcset'); }
+        if (img.complete) fallback();
+        else img.addEventListener('error', fallback, {once: true});
+    }
+    window.addEventListener('pagereveal', reserveCover, {once: true});
+    document.addEventListener('readystatechange', reserveCover, {once: true});
+
+    // Back can skip lazy images above the viewport. Restore their space without
+    // forcing a download or changing the browser's saved scroll position.
+    document.addEventListener('readystatechange', function () {
+        var photos = document.querySelectorAll('.blog__image img');
+        if (!photos.length) return;
+        var previous = sizes();
+        photos.forEach(function (img) {
+            var ratio = previous[source(img)];
+            if (ratio > 0) img.style.aspectRatio = 'auto ' + ratio;
+        });
+        window.addEventListener('pagehide', function () {
+            var ratios = sizes();
+            photos.forEach(function (img) {
+                var url = source(img);
+                var ratio = img.naturalHeight ? img.naturalWidth / img.naturalHeight : previous[url];
+                if (!ratio) return;
+                delete ratios[url];
+                ratios[url] = ratio;
+            });
+            Object.keys(ratios).slice(0, -60).forEach(function (url) { delete ratios[url]; });
+            try { sessionStorage.setItem(key, JSON.stringify(ratios)); } catch (e) {}
+        });
+    }, {once: true});
+})();
+</script>
+    <script type="speculationrules">
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/ghost/*"}},{"not":{"href_matches":"/members/*"}},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
+    </script>
+
+<script type="text/javascript" async="" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js?network-code=154013155"></script><script type="text/javascript" async="" src="https://cdn.intergient.com/prebid/prebid.92714df5005a485c9eda.js"></script><style>.fluidvids {width: 100%; max-width: 100%; position: relative;}.fluidvids-item {position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;}</style><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js" async="" fetchpriority="high"></script><script async="" fetchpriority="high" src="https://fundingchoicesmessages.google.com/i/154013155?ers=3"></script><script type="text/javascript" src="//cdn.intergient.com/pageos/V.20261228.1/pageos.js" async=""></script><link rel="stylesheet" href="https://config.playwire.com/1025100/v2/websites/75114/styles.css"><script type="text/javascript" async="" src="https://solutions.cdn.optable.co/playwire/sdk.js" data-optable-sdk="true"></script><script type="text/javascript" src="https://tags.crwdcntrl.net/lt/c/17138/sync.min.js" async="" id="lotameScript"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxXCa1qidJlaeTlAyPn4S6vsudgmEVE3EfTfQf_SZqjMDxi37H8jvetSWj3foq_5VKMBad8Xzo7VGTxh2bFyOBMPbi6zcsEIPFvyeqbKwfNCcLKH_qFBUeom7WqQL_a3CPNKUD40Uw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4OTE3Mjc1LDQwODAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVuZWVkbGVkcm9wLmNvbS9sb3ZlZC1saXN0LzIwMjUvIixudWxsLFtbOCwiQTd3cElCMWFxNm8iXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsOTUwXV1dIl0sWzM1LCIxNzk4OTE3Mjc1Il0sWzE5LCIyIl0sWzE3LCJbMF0iXSxbMjQsIiJdLFsyOSwiZmFsc2UiXV1d"></script><script esp-signal="true" src="https://connectid.analytics.yahoo.com/connectId-gpt.js"></script><script esp-signal="true" src="https://oa.openxcdn.net/esp.js"></script><script esp-signal="true" src="https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js"></script><script esp-signal="true" src="https://static.criteo.net/js/ld/publishertag.ids.js"></script><script type="text/javascript">!function(a,l,b,c,k,s,t,g,A){a.CustomerConnectAnalytics=k,a[k]=a[k]||function(){ (a[k].q=a[k].q||[]).push(arguments)},g=l.createElement(b),A=l.getElementsByTagName(b)[0],g.type="text/javascript",g.async=!0,g.src=c+"?id="+s+"&parentId="+t,A.parentNode.insertBefore(g,A) }(window,document,"script","//carbon-cdn.ccgateway.net/script","cca",window.location.hostname,"5bb3e20859");</script><script type="text/javascript" src="https://ps.eyeota.net/pixel?pid=m51mh00&amp;t=ajs&amp;uid=user_8d5463b2-067e-4dc9-8322-bd67ba4eff35_1798917275464" async="" defer=""></script><script src="https://config.aps.amazon-adsystem.com/configs/bd056b42-51db-43ce-9a8e-3b11319b5d1f" type="text/javascript" async="async"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxW4iUfXrZzACEYtnqTV3SSEBZHLG0TJ1Qp5cZ7RpL1qjIjkgnHtVcEmTNreHERf9N2mFXTXOzCRuEt-KQ44t9rhLVOe71v9a52etuAW5E7mNxDSGEckLHs_8JMmom-pbc53QnTy5A==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4OTE3Mjc1LDY0NjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsOV0sbnVsbCwyLG51bGwsImVuIl0sImh0dHBzOi8vdGhlbmVlZGxlZHJvcC5jb20vbG92ZWQtbGlzdC8yMDI1LyIsbnVsbCxbWzgsIkE3d3BJQjFhcTZvIl0sWzksImVuLVVTIl0sWzE4LCJbW1tudWxsLDk1MF1dXSJdLFszNSwiMTc5ODkxNzI3NSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ"></script><script src="//cdn.id5-sync.com/api/1.0/id5-api.js"></script><script src="https://tags.crwdcntrl.net/lt/c/16576/sync.min.js"></script><script src="//secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js"></script><script src="https://tag.durationmedia.net/pubs/1000296/dm.js" id="dm-script"></script></head>
+<body class="post-template tag-loved-list">
+    <div class="tnd_link_reveal_cover" aria-hidden="true"></div>
+
+        <template id="tnd-late-scripts"><meta name="generator" content="Ghost 6.85">
     <link rel="alternate" type="application/rss+xml" title="The Needle Drop" href="https://theneedledrop.com/rss/">
     <script defer="" src="https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js" data-i18n="true" data-ghost="https://theneedledrop.com/" data-key="349cc727bf28ccbbbe01a4b281" data-api="https://theneedledrop.com/ghost/api/content/" data-locale="en" crossorigin="anonymous"></script><script async="" src="https://js.stripe.com/v3/"></script>
     <script defer="" src="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js" data-key="349cc727bf28ccbbbe01a4b281" data-styles="https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css" data-sodo-search="https://theneedledrop.com/" data-locale="en" crossorigin="anonymous"></script>
@@ -384,6 +495,22 @@ Mon Laferte - FEMME">
                 newDiv.className = 'youtube-player';
                 newDiv.setAttribute('data-provider-name', 'YouTube');
                 newDiv.innerHTML = `<iframe src="${newSrc}" height="480" width="854" scrolling="no" frameborder="0" allowfullscreen></iframe>`;
+
+                // Imported reviews can contain article copy inside the video wrapper.
+                // Keep those nodes beside this player, before any following copy or video.
+                if (targetDiv.matches('.post_c_in > .intrinsic > .embed-block-wrapper > .sqs-video-wrapper')) {
+                    var copy = document.createDocumentFragment();
+                    // A few imports nest one more video wrapper around the article text.
+                    targetDiv.querySelectorAll('p, blockquote, h3').forEach(function (node) {
+                        var parent = node.parentElement;
+                        if (parent === targetDiv ||
+                            (parent.matches('.embed-block-wrapper > .sqs-video-wrapper') &&
+                             parent.parentElement.parentElement === targetDiv)) {
+                            copy.appendChild(node);
+                        }
+                    });
+                    if (copy.hasChildNodes()) targetDiv.after(copy);
+                }
 
                 // Replace the old div with the new div
                 targetDiv.parentNode.replaceChild(newDiv, targetDiv);
@@ -477,67 +604,6 @@ Mon Laferte - FEMME">
     });
 }());
 </script>
-    <script>
-(function () {
-    if (!('onpagereveal' in window)) return;
-    var CARD = { photo: '.tnd_pic .blog__image img', headline: 'h3', writer: '.tnd_by', label: '.tnd_label a', score: '.tnd_pic .tnd_score' };
-    var PAGE = { photo: '.gh-article-image img, .tnd_spot', headline: '.tnd_title', writer: '.post_top_format .tnd_by', label: '.tnd_mid > a', score: '.tnd_mid .tnd_score', credit: '.gh-article-image figcaption' };
-    var tapped, KEY = 'tnd-card-open';
-    function path(url) { return new URL(url, location.href).pathname; }
-    function save(value) { try { value ? sessionStorage.setItem(KEY, value) : sessionStorage.removeItem(KEY); } catch (e) {} }
-    function saved() { try { return sessionStorage.getItem(KEY); } catch (e) {} }
-    function seen(el) { var b = el.getBoundingClientRect(); return b.width && b.bottom > 0 && b.top < innerHeight; }
-    function name(root, parts, done) {
-        var used = [], holder = root && root.querySelector('.tnd_article--video .post_title_holder'), spot;
-        if (holder) { // the place of the video, which may not be there yet
-            spot = document.createElement('i');
-            spot.className = 'tnd_spot';
-            holder.appendChild(spot);
-        }
-        Object.keys(parts).forEach(function (key) {
-            var el = root && root.querySelector(parts[key]);
-            if (el && seen(el)) { el.style.viewTransitionName = 'tnd-' + key; used.push(el); }
-        });
-        function end() { used.forEach(function (el) { el.style.viewTransitionName = ''; }); if (spot) spot.remove(); }
-        done.then(end, end);
-        return used.length;
-    }
-    function cardFor(where) {
-        return [].filter.call(document.querySelectorAll('.blog__item'), function (card) {
-            var link = card.querySelector('h3 a');
-            return link && path(link.href) === where && seen(card);
-        })[0];
-    }
-    document.addEventListener('click', function (e) {
-        var link = e.target.closest && e.target.closest('.blog__image a, .blog__item h3 a');
-        tapped = link && link.closest('.blog__item') && { card: link.closest('.blog__item'), to: path(link.href) };
-    }, true);
-    addEventListener('pageswap', function (e) {
-        var to = e.activation && e.activation.entry && e.activation.entry.url && path(e.activation.entry.url);
-        var back = e.activation && e.activation.navigationType === 'traverse' && document.querySelector('.tnd_article .tnd_mid');
-        save('');
-        if (!e.viewTransition) return;
-        if (tapped && (!to || to === tapped.to)) { save('open ' + tapped.to); if (document.activeElement) document.activeElement.blur(); name(tapped.card, CARD, e.viewTransition.finished); }
-        else if (back && scrollY < innerHeight / 2) { save('back ' + location.pathname); name(document, PAGE, e.viewTransition.finished); }
-        else e.viewTransition.skipTransition();
-        tapped = null;
-    });
-    addEventListener('pagereveal', function (e) {
-        var job = (saved() || '').split(' ');
-        save('');
-        if (!e.viewTransition) return;
-        if (job[0] === 'open' && job[1] === location.pathname) name(document, PAGE, e.viewTransition.finished);
-        else if (job[0] !== 'back' || !name(cardFor(job[1]), CARD, e.viewTransition.finished)) e.viewTransition.skipTransition();
-    });
-})();
-</script>
-    <script type="speculationrules">
-    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/ghost/*"}},{"not":{"href_matches":"/members/*"}},{"not":{"href_matches":"/*\\?*"}}]},"eagerness":"moderate"}]}
-    </script>
-
-<script type="text/javascript" async="" src="https://securepubads.g.doubleclick.net/tag/js/gpt.js?network-code=154013155"></script><script type="text/javascript" async="" src="https://cdn.intergient.com/prebid/prebid.92714df5005a485c9eda.js"></script><script type="text/javascript" src="//cdn.intergient.com/pageos/V.20261228.1/pageos.js" async=""></script><style>.fluidvids {width: 100%; max-width: 100%; position: relative;}.fluidvids-item {position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;}</style><link rel="stylesheet" href="https://config.playwire.com/1025100/v2/websites/75114/styles.css"><script type="text/javascript" async="" src="https://solutions.cdn.optable.co/playwire/sdk.js" data-optable-sdk="true"></script><script type="text/javascript" src="https://tags.crwdcntrl.net/lt/c/17138/sync.min.js" async="" id="lotameScript"></script><meta http-equiv="origin-trial" content="AlK2UR5SkAlj8jjdEc9p3F3xuFYlF6LYjAML3EOqw1g26eCwWPjdmecULvBH5MVPoqKYrOfPhYVL71xAXI1IBQoAAAB8eyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="Amm8/NmvvQfhwCib6I7ZsmUxiSCfOxWxHayJwyU1r3gRIItzr7bNQid6O8ZYaE1GSQTa69WwhPC9flq/oYkRBwsAAACCeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiV2ViVmlld1hSZXF1ZXN0ZWRXaXRoRGVwcmVjYXRpb24iLCJleHBpcnkiOjE3NTgwNjcxOTksImlzU3ViZG9tYWluIjp0cnVlfQ=="><meta http-equiv="origin-trial" content="A9nrunKdU5m96PSN1XsSGr3qOP0lvPFUB2AiAylCDlN5DTl17uDFkpQuHj1AFtgWLxpLaiBZuhrtb2WOu7ofHwEAAACKeyJvcmlnaW4iOiJodHRwczovL2RvdWJsZWNsaWNrLm5ldDo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A93bovR+QVXNx2/38qDbmeYYf1wdte9EO37K9eMq3r+541qo0byhYU899BhPB7Cv9QqD7wIbR1B6OAc9kEfYCA4AAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXN5bmRpY2F0aW9uLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><meta http-equiv="origin-trial" content="A1S5fojrAunSDrFbD8OfGmFHdRFZymSM/1ss3G+NEttCLfHkXvlcF6LGLH8Mo5PakLO1sCASXU1/gQf6XGuTBgwAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZXRhZ3NlcnZpY2VzLmNvbTo0NDMiLCJmZWF0dXJlIjoiQUlQcm9tcHRBUElNdWx0aW1vZGFsSW5wdXQiLCJleHBpcnkiOjE3NzQzMTA0MDAsImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9"><script src="https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612100101/pubads_impl.js" async="" fetchpriority="high"></script><script async="" fetchpriority="high" src="https://fundingchoicesmessages.google.com/i/154013155?ers=3"></script><script type="text/javascript">!function(a,l,b,c,k,s,t,g,A){a.CustomerConnectAnalytics=k,a[k]=a[k]||function(){ (a[k].q=a[k].q||[]).push(arguments)},g=l.createElement(b),A=l.getElementsByTagName(b)[0],g.type="text/javascript",g.async=!0,g.src=c+"?id="+s+"&parentId="+t,A.parentNode.insertBefore(g,A) }(window,document,"script","//carbon-cdn.ccgateway.net/script","cca",window.location.hostname,"5bb3e20859");</script><script type="text/javascript" src="https://ps.eyeota.net/pixel?pid=m51mh00&amp;t=ajs&amp;uid=user_d07459e7-7cc3-4bf8-931d-9ade40926851_1798837841576" async="" defer=""></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxVMZrLEx84JIiJ23gv0BRaX9JHMAILJDEsR0i5nLNqnnB9Atl_2MOgbMgfAczpxBVPZZ-y2NpRZXP-AwMMl3caiucOlKmWZUXfVJVepoJNwsw_VxFYajBB8KrSCZpjehgF6ewyaCg==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4ODM3ODQxLDc0NDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly90aGVuZWVkbGVkcm9wLmNvbS9sb3ZlZC1saXN0LzIwMjUvIixudWxsLFtbOCwiQTd3cElCMWFxNm8iXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsMTEyOF1dXSJdLFszNSwiMTc5ODgzNzg0MSJdLFsxOSwiMiJdLFsxNywiWzBdIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ"></script><script esp-signal="true" src="https://connectid.analytics.yahoo.com/connectId-gpt.js"></script><script esp-signal="true" src="https://oa.openxcdn.net/esp.js"></script><script esp-signal="true" src="https://invstatic101.creativecdn.com/encrypted-signals/encrypted-tag-g.js"></script><script esp-signal="true" src="https://static.criteo.net/js/ld/publishertag.ids.js"></script><script src="https://config.aps.amazon-adsystem.com/configs/bd056b42-51db-43ce-9a8e-3b11319b5d1f" type="text/javascript" async="async"></script><script async="" src="https://fundingchoicesmessages.google.com/f/AGSKWxV-QpiaWbEkOj85tArAObHn25rJ9Wr8pdzBAxd5ucDTKlUul8gcb2D14ssUUDdpeBRW5GrZFZtBzHczKbMaeBNMpx9KN5IVtiglLDgEtMPPsg6r5ieem10q4jox-BxZ8Ymj9DJmVA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk4ODM3ODQxLDc5MzAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsOV0sbnVsbCwyLG51bGwsImVuIl0sImh0dHBzOi8vdGhlbmVlZGxlZHJvcC5jb20vbG92ZWQtbGlzdC8yMDI1LyIsbnVsbCxbWzgsIkE3d3BJQjFhcTZvIl0sWzksImVuLVVTIl0sWzE4LCJbW1tudWxsLDExMjhdXV0iXSxbMzUsIjE3OTg4Mzc4NDEiXSxbMTksIjIiXSxbMTcsIlswXSJdLFsyNCwiIl0sWzI5LCJmYWxzZSJdXV0"></script><script src="//cdn.id5-sync.com/api/1.0/id5-api.js"></script><script src="https://tags.crwdcntrl.net/lt/c/16576/sync.min.js"></script><script src="//secure.cdn.fastclick.net/js/pubcid/latest/pubcid.min.js"></script><script src="https://tag.durationmedia.net/pubs/1000296/dm.js" id="dm-script"></script></head>
-<body class="post-template tag-loved-list">
-    <div class="tnd_link_reveal_cover" aria-hidden="true"></div>
 
     <div class="xoxo_fn_stickynav ajax_enable">
     <div class="progress"></div>
@@ -604,7 +670,7 @@ Mon Laferte - FEMME">
                             <div class="xoxo_fn_social_list">
                                 <ul>
     <li>
-        <a href="https://www.twitter.com/@theneedledrop" target="_blank" rel="noopener">
+        <a href="https://www.twitter.com/@theneedledrop" aria-label="X" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" width="24px" height="24px" viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;" xml:space="preserve" class="fn__svg replaced-svg">
                                         
 <path d="M14.095479,10.316482L22.286354,1h-1.940718l-7.115352,8.087682L7.551414,1H1l8.589488,12.231093L1,23h1.940717  l7.509372-8.542861L16.448587,23H23L14.095479,10.316482z M11.436522,13.338465l-0.871624-1.218704l-6.924311-9.68815h2.981339  l5.58978,7.82155l0.867949,1.218704l7.26506,10.166271h-2.981339L11.436522,13.338465z"></path>
@@ -614,7 +680,7 @@ Mon Laferte - FEMME">
         </a>
     </li>
     <li>
-        <a href="https://www.instagram.com/theneedledropnews/" target="_blank" rel="noopener">
+        <a href="https://www.instagram.com/theneedledropnews/" aria-label="Instagram" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M1218 5109 c-167 -20 -364 -85 -514 -170 -388 -223 -644 -611 -693 -1052 -15 -133 -15 -2521 0 -2654 71 -643 579 -1151 1222 -1222 133 -15 2521 -15 2654 0 643 71 1151 579 1222 1222 15 133 15 2521 0 2654 -71 643 -579 1151 -1222 1222 -118 13 -2554 13 -2669 0z m2892 -671 c150 -45 265 -177 290 -334 30 -185 -83 -378 -261 -445 -152 -58 -333 -17 -443 101 -231 247 -88 646 249 693 40 5 121 -2 165 -15z m-1366 -493 c309 -41 577 -174 802 -399 550 -550 550 -1422 0 -1972 -550 -550 -1422 -550 -1972 0 -550 550 -550 1422 0 1972 315 314 734 457 1170 399z">
@@ -627,7 +693,7 @@ Mon Laferte - FEMME">
                                     </svg>        </a>
     </li>
     <li>
-        <a href="https://www.facebook.com/theneedledrop/" target="_blank" rel="noopener">
+        <a href="https://www.facebook.com/theneedledrop/" aria-label="Facebook" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M2960 5104 c-394 -57 -704 -271 -868 -599 -118 -238 -142 -383 -142 -876 l0 -349 -339 0 c-188 0 -351 -4 -364 -9 -14 -6 -35 -20 -46 -32 -21 -22 -21 -29 -21 -483 0 -422 2 -463 18 -482 34 -43 47 -44 406 -44 l346 0 0 -1080 0 -1080 29 -32 29 -33 466 -3 c411 -2 470 -1 497 13 62 32 59 -18 59 1150 l0 1065 400 0 c288 0 406 3 425 12 55 25 55 29 55 517 l0 451 -29 32 -29 33 -412 3 -411 3 3 323 3 322 30 59 c33 64 88 107 162 127 21 6 169 12 328 14 160 3 301 7 313 10 13 3 35 17 48 31 l24 26 0 432 c0 424 0 432 -21 454 -11 12 -32 26 -46 32 -40 15 -801 9 -913 -7z">
@@ -664,7 +730,7 @@ Mon Laferte - FEMME">
                     <div class="xoxo_fn_social_list">
                         <ul>
     <li>
-        <a href="https://www.twitter.com/@theneedledrop" target="_blank" rel="noopener">
+        <a href="https://www.twitter.com/@theneedledrop" aria-label="X" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" width="24px" height="24px" viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;" xml:space="preserve" class="fn__svg replaced-svg">
                                         
 <path d="M14.095479,10.316482L22.286354,1h-1.940718l-7.115352,8.087682L7.551414,1H1l8.589488,12.231093L1,23h1.940717  l7.509372-8.542861L16.448587,23H23L14.095479,10.316482z M11.436522,13.338465l-0.871624-1.218704l-6.924311-9.68815h2.981339  l5.58978,7.82155l0.867949,1.218704l7.26506,10.166271h-2.981339L11.436522,13.338465z"></path>
@@ -674,7 +740,7 @@ Mon Laferte - FEMME">
         </a>
     </li>
     <li>
-        <a href="https://www.instagram.com/theneedledropnews/" target="_blank" rel="noopener">
+        <a href="https://www.instagram.com/theneedledropnews/" aria-label="Instagram" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M1218 5109 c-167 -20 -364 -85 -514 -170 -388 -223 -644 -611 -693 -1052 -15 -133 -15 -2521 0 -2654 71 -643 579 -1151 1222 -1222 133 -15 2521 -15 2654 0 643 71 1151 579 1222 1222 15 133 15 2521 0 2654 -71 643 -579 1151 -1222 1222 -118 13 -2554 13 -2669 0z m2892 -671 c150 -45 265 -177 290 -334 30 -185 -83 -378 -261 -445 -152 -58 -333 -17 -443 101 -231 247 -88 646 249 693 40 5 121 -2 165 -15z m-1366 -493 c309 -41 577 -174 802 -399 550 -550 550 -1422 0 -1972 -550 -550 -1422 -550 -1972 0 -550 550 -550 1422 0 1972 315 314 734 457 1170 399z">
@@ -687,7 +753,7 @@ Mon Laferte - FEMME">
                                     </svg>        </a>
     </li>
     <li>
-        <a href="https://www.facebook.com/theneedledrop/" target="_blank" rel="noopener">
+        <a href="https://www.facebook.com/theneedledrop/" aria-label="Facebook" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M2960 5104 c-394 -57 -704 -271 -868 -599 -118 -238 -142 -383 -142 -876 l0 -349 -339 0 c-188 0 -351 -4 -364 -9 -14 -6 -35 -20 -46 -32 -21 -22 -21 -29 -21 -483 0 -422 2 -463 18 -482 34 -43 47 -44 406 -44 l346 0 0 -1080 0 -1080 29 -32 29 -33 466 -3 c411 -2 470 -1 497 13 62 32 59 -18 59 1150 l0 1065 400 0 c288 0 406 3 425 12 55 25 55 29 55 517 l0 451 -29 32 -29 33 -412 3 -411 3 3 323 3 322 30 59 c33 64 88 107 162 127 21 6 169 12 328 14 160 3 301 7 313 10 13 3 35 17 48 31 l24 26 0 432 c0 424 0 432 -21 454 -11 12 -32 26 -46 32 -40 15 -801 9 -913 -7z">
@@ -810,7 +876,7 @@ Mon Laferte - FEMME">
         <div class="xoxo_fn_social_list">
             <ul>
     <li>
-        <a href="https://www.twitter.com/@theneedledrop" target="_blank" rel="noopener">
+        <a href="https://www.twitter.com/@theneedledrop" aria-label="X" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" width="24px" height="24px" viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;" xml:space="preserve" class="fn__svg replaced-svg">
                                         
 <path d="M14.095479,10.316482L22.286354,1h-1.940718l-7.115352,8.087682L7.551414,1H1l8.589488,12.231093L1,23h1.940717  l7.509372-8.542861L16.448587,23H23L14.095479,10.316482z M11.436522,13.338465l-0.871624-1.218704l-6.924311-9.68815h2.981339  l5.58978,7.82155l0.867949,1.218704l7.26506,10.166271h-2.981339L11.436522,13.338465z"></path>
@@ -820,7 +886,7 @@ Mon Laferte - FEMME">
         </a>
     </li>
     <li>
-        <a href="https://www.instagram.com/theneedledropnews/" target="_blank" rel="noopener">
+        <a href="https://www.instagram.com/theneedledropnews/" aria-label="Instagram" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M1218 5109 c-167 -20 -364 -85 -514 -170 -388 -223 -644 -611 -693 -1052 -15 -133 -15 -2521 0 -2654 71 -643 579 -1151 1222 -1222 133 -15 2521 -15 2654 0 643 71 1151 579 1222 1222 15 133 15 2521 0 2654 -71 643 -579 1151 -1222 1222 -118 13 -2554 13 -2669 0z m2892 -671 c150 -45 265 -177 290 -334 30 -185 -83 -378 -261 -445 -152 -58 -333 -17 -443 101 -231 247 -88 646 249 693 40 5 121 -2 165 -15z m-1366 -493 c309 -41 577 -174 802 -399 550 -550 550 -1422 0 -1972 -550 -550 -1422 -550 -1972 0 -550 550 -550 1422 0 1972 315 314 734 457 1170 399z">
@@ -833,7 +899,7 @@ Mon Laferte - FEMME">
                                     </svg>        </a>
     </li>
     <li>
-        <a href="https://www.facebook.com/theneedledrop/" target="_blank" rel="noopener">
+        <a href="https://www.facebook.com/theneedledrop/" aria-label="Facebook" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M2960 5104 c-394 -57 -704 -271 -868 -599 -118 -238 -142 -383 -142 -876 l0 -349 -339 0 c-188 0 -351 -4 -364 -9 -14 -6 -35 -20 -46 -32 -21 -22 -21 -29 -21 -483 0 -422 2 -463 18 -482 34 -43 47 -44 406 -44 l346 0 0 -1080 0 -1080 29 -32 29 -33 466 -3 c411 -2 470 -1 497 13 62 32 59 -18 59 1150 l0 1065 400 0 c288 0 406 3 425 12 55 25 55 29 55 517 l0 451 -29 32 -29 33 -412 3 -411 3 3 323 3 322 30 59 c33 64 88 107 162 127 21 6 169 12 328 14 160 3 301 7 313 10 13 3 35 17 48 31 l24 26 0 432 c0 424 0 432 -21 454 -11 12 -32 26 -46 32 -40 15 -801 9 -913 -7z">
@@ -965,15 +1031,17 @@ Mon Laferte - FEMME">
 <nav class="tnd_pills" aria-label="Other years">
     <a href="https://theneedledrop.com/loved-list/2026/">2026</a><a href="https://theneedledrop.com/loved-list/2025/" aria-current="page">2025</a><a href="https://theneedledrop.com/loved-list/2024/">2024</a><a href="https://theneedledrop.com/loved-list/2023/">2023</a><a href="https://theneedledrop.com/loved-list/2022/">2022</a><a href="https://theneedledrop.com/loved-list/2021/">2021</a><a href="https://theneedledrop.com/loved-list/2020/">2020</a><a href="https://theneedledrop.com/loved-list/2019/">2019</a><a href="https://theneedledrop.com/loved-list/2018/">2018</a><a href="https://theneedledrop.com/loved-list/2017/">2017</a><a href="https://theneedledrop.com/loved-list/2016/">2016</a><a href="https://theneedledrop.com/loved-list/2015/">2015</a><a href="https://theneedledrop.com/loved-list/2014/">2014</a><a href="https://theneedledrop.com/loved-list/2013/">2013</a><a href="https://theneedledrop.com/loved-list/2012/">2012</a><a href="https://theneedledrop.com/loved-list/2011/">2011</a><a href="https://theneedledrop.com/loved-list/2010/">2010</a><a href="https://theneedledrop.com/loved-list/2009/">2009</a>
 </nav>
-<script defer="" src="/assets/js/loved-list.js?v=X6H39Kj_cm3EoXKl" data-face="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></script>
+<script defer="" src="/assets/js/loved-list.js?v=RmC1W4tei6eohLgr" data-face="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></script>
                                                 </div>
                                                 <div class="post_content">
                                                     <div class="post_c_in">
-                                                                        <h3 id="anthony%E2%80%99s-810-albums"><strong>Anthony’s 8/10+ Albums</strong></h3><p class="tnd_loved"><a href="https://theneedledrop.com/album-reviews/annahstasia-tether-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/ae371a9b-95de-4c92-b0ff-cac39ea05c7a/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Annahstasia</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tether</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/agriculture-the-spiritual-sound-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/117/711/458/0eb715rd3zLywXvW6BPpEmKay/2e7b6454913ac3995d669cae6c682f995a939086.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Agriculture</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Spiritual Sound</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/navy-blue-the-sword-the-soaring-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/117/437/154/nGPeXKvLJY7y9WZr6d81p93OM/ef21211d44e433c8d0223b2c41aee322ae423b71.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Navy Blue</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Sword &amp; the Soaring</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/de-la-soul-cabin-in-the-sky-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/b9/c2/2ab9c260-7ba6-7b6a-5ed0-08d9274f8122/199806666579.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">De La Soul</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Cabin in the Sky</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/oneohtrix-point-never-tranquilizer-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/9f/b2/ac9fb264-1e54-da14-5ee3-688a53971c64/5056818805226.png/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Oneohtrix Point Never</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tranquilizer</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/miffle-goodbye-world-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/b6/c0/f8b6c040-adf6-cd28-1648-2017bf2eb119/artwork.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">miffle</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">goodbye, world!</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/gabriel-jacoby-gutta-child-ep-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/60/a1/a560a173-a3be-39c8-4e22-348f93642757/25CRGIM51321.rgb.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Gabriel Jacoby</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">gutta child (EP)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/chat-pile-hayden-pedigo-in-the-earth-again-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://theneedledrop.com/content/images/size/w320/2025/11/Screenshot-2025-11-18-8.44.22-AM.png"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Chat Pile &amp; Hayden Pedigo</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">In the Earth Again</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/danny-brown-stardust-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/114/398/224/DqR2v1kNaYM8oxDmQ8epZrOWP/50887ca96a57c02395a882a18d67fbf322ac96a9.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Danny Brown</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Stardust</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mon-laferte-femme-fatale-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/49/27/6e4927df-c78d-8466-8d3a-262c96b4ca2c/196874433935.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Mon Laferte</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">FEMME FATALE</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/hannah-frances-nested-in-tangles-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/19/ee/4f19ee49-7607-a570-f43b-c2f4a9203e9d/116094.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Hannah Frances</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Nested in Tangles</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/gaby-amarantos-rock-doido-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/108/884/874/LWXrA1qRoQvORAgAYypMJegBj/80b7c24321b81fe3685a08e0fcec4ef8963b6554.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Gaby Amarantos</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Rock Doido</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/snooper-worldwide-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/09/6a/55096a7a-da3a-4150-8a89-2007bcf19026/55813.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Snõõper</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Worldwide</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/geese-getting-killed-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/107/509/733/Lvpkalx2D6BA8e9JzWE7rB3Xq/c20f85b977cda8d242b82eb849c57f0e756c6cd3.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Geese</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Getting Killed</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/the-hives-the-hives-forever-forever-the-hives-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/107/041/599/9BvRDJ724zWJ4n23YlAKNOd03/29d75a067c2fcf8eebcd47c78b1da5cc1b75d34b.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">The Hives</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Hives Forever Forever The Hives</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/guerilla-toss-youre-weird-now-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/e7/f9/0fe7f93a-8fd6-7766-1d39-8ad7dd0ed597/098787164565.png/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Guerilla Toss</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">You're Weird Now</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/maruja-pain-to-power-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/105/793/655/9BvRDJ724zWJ7aEgYlAKNOd03/122c870d4f2f3b68f3c9390589fbb8f1d837157e.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Maruja</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Pain to Power</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ho99o9-tomorrow-we-escape-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/104/814/645/9e2VGL0qn6V9kBrdzEAv5mxr1/394670bc6e3b1b4dc1658372d4bc06d2eaf634e1.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ho99o9</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tomorrow We Escape</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/nourished-by-time-the-passionate-ones-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/a0f0cb15-7873-44f4-a0d5-89f4f11e61fc/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Nourished by Time</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Passionate Ones</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/earl-sweatshirt-live-laugh-love-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/102/758/961/OA0Ekvge5YdKmN0dQKqRLpWxX/7efe2b49be16b2ebd1ba1aadc3bf25ef8f87249e.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Earl Sweatshirt</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Live Laugh Love</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ninajirachi-i-love-my-computer-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/102/062/619/DdWb1LGkNYN5bqaoQ70OKvRAP/4355a0c7e6ff7b6710ff39f637b4bf309667676c.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ninajirachi</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">I Love My Computer</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/jid-god-does-like-ugly-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/03/27/8f032708-9eca-d295-e8cd-afc4b0845328/25UM1IM06439.rgb.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">JID</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">God Does Like Ugly</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tyler-childers-snipe-hunter-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/099/825/600/NgL30amMOYenE8pJzprJxBoye/2ac46d93457baa4af241811e7a2a9c79bf4faacb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tyler Childers</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Snipe Hunter</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/quadeca-vanisher-horizon-scraper-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/5f/da/c35fda1f-ad32-33ec-8f38-6756ef88a6c4/1248.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Quadeca</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Vanisher, Horizon Scraper</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/sumac-moor-mother-the-film-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/1c/09/041c091f-759a-c550-f4d5-cac5c0e9c059/790377062960.png/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">SUMAC and Moor Mother</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Film</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tyler-the-creator-dont-tap-the-glass-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/2b/93/9e2b93b7-43a9-e814-e0ae-c55a1b7e17d6/196873463513.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tyler, the Creator</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">DON'T TAP THE GLASS</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/clipse-let-god-sort-em-out-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/a4/97/3ba497f7-a590-6e1a-01ae-7f34169018ed/1625.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Clipse</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Let God Sort Em Out</span></span><span class="tnd_score"><b>10</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tropical-fuck-storm-fairyland-codex-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/094/982/251/jMVrobL3AQ57dnJvzG9ReqJW5/f8f2ebbeee3bc29736c1db4208a3aa6d3f1a5fe2.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tropical Fuck Storm</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Fairyland Codex</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/aesop-rock-black-hole-superette-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/65/a9/fb65a978-6e9a-dbdb-13d5-1f4fd29159a0/51794.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Aesop Rock</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Black Hole Superette</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mckinley-dixon-magic-alive-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/093/672/802/APW1bDp49YKbZGy0QjmVoORax/3d3b5833cb14d02b6ceddaadac4c6952578fcb81.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">McKinley Dixon</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Magic, Alive!</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/little-simz-lotus-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/749672ae-a51d-4cf5-920c-beaeab147bb6/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Little Simz</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Lotus</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/miley-cyrus-something-beautiful-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/b1/63/beb16362-169d-b53f-7186-eccf028d7830/196872959222.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Miley Cyrus</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Something Beautiful</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/honningbarna-soft-spot-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/8176aa28-17af-4e40-908a-ba327748636e/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Honningbarna</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Soft Spot</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/model-actriz-pirouette-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/090/038/665/nBjKDywPW6ZmZbOaz4vgVoMrN/cf740e4dc8be114e1911d203aa9d580a09f92d0f.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Model/Actriz</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Pirouette</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/deerhoof-noble-and-godlike-in-ruin-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/19/bb/e819bb91-5fc2-5ac5-1d01-d554ae88956e/51541.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Deerhoof</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Noble and Godlike in Ruin</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/natalia-lafourcade-cancionera-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/08/27/e708271d-69f4-338c-720b-c9f7b758a85c/196872955699.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Natalia Lafourcade</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Cancionera</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/viagra-boys-viagr-aboys-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/089/112/791/NWlVkgmbMQEAbJ5yQZyAqEwDo/217abfaf9d5efaadd8ad3080f2075d33bb6d56ee.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Viagra Boys</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">viagr aboys</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/infinity-knives-brian-ennals-a-city-drowned-in-gods-black-tears-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/088/375/249/aMBJ5DWdLYPeOZwlzXRNjrp4Z/cbfec02e6caea2b3768748f751fde6132a0e18c8.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Infinity Knives &amp; Brian Ennals</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">A City Drowned in God's Black Tears</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/backxwash-only-dust-remains-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/088/094/079/MRj52Zwoa6xdn0y06xWkdO3eE/1906b46c6d82b307253816738a3cb9f58f1b0499.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Backxwash</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Only Dust Remains</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/bon-iver-sable-fable-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/4843294e-a8ab-4a39-864b-36faa09a2dd8/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Bon Iver</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">SABLE, fABLE</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/jane-remover-revengeseekerz-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/a77018ca-5db9-45ed-918a-a04a30e8136b/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Jane Remover</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Revengeseekerz</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/black-country-new-road-forever-howlong-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/087/103/480/PwAV5rMNq6OlqlZAQkBm274Op/fc84526d3c0178892982358b296509affd13d00a.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Black Country, New Road</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Forever Howlong</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/deafheaven-lonely-people-with-power-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/82/6a/fc826a19-49f2-025e-ba21-43789ec44a8b/075679623966.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Deafheaven</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Lonely People with Power</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/spellling-portrait-of-my-heart-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/cc/47/8bcc4753-82ac-7639-f334-7fe97dda4d3d/50855.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">SPELLLING</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Portrait of My Heart</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/imperial-triumphant-goldstar-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/f4267ec6-6d8f-474d-9ccd-0d177858f39c/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Imperial Triumphant</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Goldstar</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/paris-texas-they-left-me-with-the-sword-they-left-me-with-a-gun-double-ep-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/084/574/676/jMDOvP3KezRo9XgG6lqoyk8AW/cc098d77b11375e5637a261b0e0383881b07a066.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Paris Texas</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">They Left Me with the Sword &amp; They Left Me with a Gun (EPs)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/panda-bear-sinister-grift-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/9d/ea/739dea25-6e3b-743e-fea3-605899b21ed3/887828053360.png/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Panda Bear</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Sinister Grift</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/horsegirl-phonetics-on-and-on-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/a4/47/47a4476a-6884-642c-ef94-8de52645467d/191401210072.png/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Horsegirl</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Phonetics On and On</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/the-weeknd-hurry-up-tomorrow-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/fd/a3/13fda38d-fc63-ddc3-1cf2-c09251adc532/25UMGIM09489.rgb.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">The Weeknd</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Hurry Up Tomorrow</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/cameron-winter-heavy-metal-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://coverartarchive.org/release-group/a9b6e76b-190b-4802-b120-ddef0fd852b7/front-250"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Cameron Winter</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Heavy Metal (2024)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/fka-twigs-eusexua-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/c6/b5/c9c6b584-29a8-0b97-1ec6-cfdf034228b9/075679623805.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">FKA twigs</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">EUSEXUA</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/prostitute-attempted-martyr-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/079/185/680/PwAV5rMNq6OBJOkAzkBm274Op/d7a20bd90451b2483c9eac73fddf5e284f78641e.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Prostitute</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Attempted Martyr (2024)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/bad-bunny-debi-tirar-mas-fotos-album-review-2/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/079/021/424/DqR2v1kNaYMBPmXZz8epZrOWP/3024652561d4af9312cc53056a5d7a6403192e46.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Bad Bunny</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">DeBÍ TiRAR MáS FOToS</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mac-miller-balloonerism-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://theneedledrop.com/content/images/size/w320/2025/01/hqdefault--4--1.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Mac Miller</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Balloonerism</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ethel-cain-perverts/" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/d1/fa/e1d1faae-072c-0806-e2b1-41f06917002c/199066077030.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ethel Cain</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Perverts (EP)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a></p><h3 id="austens-loved-albums"><strong>austen's Loved Albums</strong></h3><p class="tnd_loved"><a href="https://www.auste.net/tnd-lists/2025" class="tnd_loved__line">HER FULL 2025 LIST</a><a href="https://miffle.bandcamp.com/album/goodbye-world" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/b6/c0/f8b6c040-adf6-cd28-1648-2017bf2eb119/artwork.jpg/300x300bb.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">miffle</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">goodbye, world!</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://surfgangrecords.bandcamp.com/album/hunched-jack-mixtape" class="tnd_loved__album"><span class="tnd_loved__pic is-face"><img alt="" loading="lazy" src="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">jackzebra</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Hunched Jack Mixtape</span></span></a><a href="https://www.qobuz.com/us-en/album/willoughby-tucker-ill-always-love-you-ethel-cain/nocdond4dkdob" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/101/212/667/7gAk4KJj8QmW42vNzvwqxrD20/decbefc6ca53bf649248b89bc6f115ac4873d944.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ethel Cain</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Willoughby Tucker, I'll Always Love You</span></span><span class="tnd_score"><b>7</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://boomkat.com/products/birthing-1ed4584f-e4c8-4bb8-b7d7-df26407d7eb7" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.bannerbear.com/direct/OXVRj2Mj0LbzDBGY7J/requests/000/092/777/105/aMBJ5DWdLYP0dMVOYXRNjrp4Z/dbe031a36a7111ba8d720da983bf6f48aac8b602.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Swans</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Birthing</span></span><span class="tnd_score"><b>7</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://janeremover.bandcamp.com/album/revengeseekerz" class="tnd_loved__album"><span class="tnd_loved__pic is-face"><img alt="" loading="lazy" src="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Jane Remover</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Revengeseekerz / Indie rock / ♡ / Ghostholding</span></span></a><a href="https://losthuthanaka.bandcamp.com/album/los-thuthanaka-2" class="tnd_loved__album"><span class="tnd_loved__pic is-face"><img alt="" loading="lazy" src="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Los Thuthanaka</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Los Thuthanaka</span></span></a><a href="https://erstwhilerecords.bandcamp.com/album/sheer-hellish-miasma-ii" class="tnd_loved__album"><span class="tnd_loved__pic is-face"><img alt="" loading="lazy" src="/assets/images/tnd-fantano.webp?v=ZeP4XBCjXUNeropt"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Kevin Drumm</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Sheer Hellish Miasma II</span></span></a></p><h3 id="anthony%E2%80%99s-2025-playlist"><strong>Anthony’s 2025 Playlist</strong></h3>
+                                                                    
+            <h3 id="anthony%E2%80%99s-810-albums"><strong>Anthony’s 8/10+ Albums</strong></h3><p class="tnd_loved"><a href="https://theneedledrop.com/album-reviews/annahstasia-tether-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/paaqkoPO-bs/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Annahstasia</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tether</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/agriculture-the-spiritual-sound-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/zbwQjqvGjwo/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Agriculture</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Spiritual Sound</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/navy-blue-the-sword-the-soaring-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/k3IDgmZ5a6c/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Navy Blue</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Sword &amp; the Soaring</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/de-la-soul-cabin-in-the-sky-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/WnDgEU5n8CY/mq3.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">De La Soul</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Cabin in the Sky</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/oneohtrix-point-never-tranquilizer-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/RkAwHbcg5j8/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Oneohtrix Point Never</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tranquilizer</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/miffle-goodbye-world-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/2DcJ3OITnPo/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">miffle</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">goodbye, world!</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/gabriel-jacoby-gutta-child-ep-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/mwfKnLS_D1M/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Gabriel Jacoby</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">gutta child (EP)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/chat-pile-hayden-pedigo-in-the-earth-again-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/8QTXHQrk9OE/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Chat Pile &amp; Hayden Pedigo</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">In the Earth Again</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/danny-brown-stardust-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/MoumT_YyuLA/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Danny Brown</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Stardust</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mon-laferte-femme-fatale-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/xBNNXGheaoE/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Mon Laferte</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">FEMME FATALE</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/hannah-frances-nested-in-tangles-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/VZggcXze4RU/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Hannah Frances</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Nested in Tangles</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/gaby-amarantos-rock-doido-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/07IzlHPo6ZA/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Gaby Amarantos</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Rock Doido</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/snooper-worldwide-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/gz9jU47n-Pg/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Snõõper</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Worldwide</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/geese-getting-killed-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/NuuUBAhrt7M/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Geese</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Getting Killed</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/the-hives-the-hives-forever-forever-the-hives-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/yeQRdTAvDS4/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">The Hives</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Hives Forever Forever The Hives</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/guerilla-toss-youre-weird-now-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/rIn9-rvpx9Y/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Guerilla Toss</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">You're Weird Now</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/maruja-pain-to-power-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/KLdfCvUVpbs/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Maruja</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Pain to Power</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ho99o9-tomorrow-we-escape-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/0H3YmNGIlcw/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ho99o9</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Tomorrow We Escape</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/nourished-by-time-the-passionate-ones-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/NQcSoNc0m5o/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Nourished by Time</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Passionate Ones</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/earl-sweatshirt-live-laugh-love-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/YIN2veGtG18/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Earl Sweatshirt</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Live Laugh Love</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ninajirachi-i-love-my-computer-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/l9N7uhz37r0/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ninajirachi</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">I Love My Computer</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/jid-god-does-like-ugly-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/O8sSbBW1wsQ/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">JID</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">God Does Like Ugly</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tyler-childers-snipe-hunter-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/q4UKf_dZ1aI/mqdefault.jpg" style="--tnd-portrait-x: 60%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tyler Childers</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Snipe Hunter</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/quadeca-vanisher-horizon-scraper-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/Sq-Co2KApIM/mqdefault.jpg" style="--tnd-portrait-x: 60%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Quadeca</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Vanisher, Horizon Scraper</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/sumac-moor-mother-the-film-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/KhlrINF47wM/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">SUMAC and Moor Mother</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">The Film</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tyler-the-creator-dont-tap-the-glass-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/-gUeT-lN6Dk/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tyler, the Creator</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">DON'T TAP THE GLASS</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/clipse-let-god-sort-em-out-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/h-aYBc_xXDU/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Clipse</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Let God Sort Em Out</span></span><span class="tnd_score"><b>10</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/tropical-fuck-storm-fairyland-codex-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/VZc3bW2BjUI/mq1.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Tropical Fuck Storm</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Fairyland Codex</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/aesop-rock-black-hole-superette-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/GjimApEZOcc/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Aesop Rock</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Black Hole Superette</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mckinley-dixon-magic-alive-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/zeHXnIuYmjY/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">McKinley Dixon</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Magic, Alive!</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/little-simz-lotus-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/XMvqMor_gzs/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Little Simz</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Lotus</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/miley-cyrus-something-beautiful-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/9GHTupUhZWk/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Miley Cyrus</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Something Beautiful</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/honningbarna-soft-spot-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/FMNCT1WIV7g/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Honningbarna</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Soft Spot</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/model-actriz-pirouette-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/m-DLEtXAwI4/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Model/Actriz</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Pirouette</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/deerhoof-noble-and-godlike-in-ruin-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/-9nXr-7OAu0/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Deerhoof</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Noble and Godlike in Ruin</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/natalia-lafourcade-cancionera-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/IVzVV_D87s0/mqdefault.jpg" style="--tnd-portrait-x: 60%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Natalia Lafourcade</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Cancionera</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/viagra-boys-viagr-aboys-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/uHrBFoj0F24/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Viagra Boys</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">viagr aboys</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/infinity-knives-brian-ennals-a-city-drowned-in-gods-black-tears-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/LeJ3I-OAJaY/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Infinity Knives &amp; Brian Ennals</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">A City Drowned in God's Black Tears</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/backxwash-only-dust-remains-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/NBB4FZ0Pf0Y/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Backxwash</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Only Dust Remains</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/bon-iver-sable-fable-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/-Zrt1I-2lPU/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Bon Iver</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">SABLE, fABLE</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/jane-remover-revengeseekerz-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/CVtU-1G1Z1s/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Jane Remover</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Revengeseekerz</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/black-country-new-road-forever-howlong-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/14hQf1Gum7U/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Black Country, New Road</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Forever Howlong</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/deafheaven-lonely-people-with-power-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/wzSCutIMRUo/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Deafheaven</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Lonely People with Power</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/spellling-portrait-of-my-heart-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/eBnGvMClOyg/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">SPELLLING</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Portrait of My Heart</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/imperial-triumphant-goldstar-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/uBMsMxw9Aeo/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Imperial Triumphant</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Goldstar</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/paris-texas-they-left-me-with-the-sword-they-left-me-with-a-gun-double-ep-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/tQuOOvWWr-M/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Paris Texas</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">They Left Me with the Sword &amp; They Left Me with a Gun (EPs)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/panda-bear-sinister-grift-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/9gsKA8wNwbc/mqdefault.jpg" style="--tnd-portrait-x: 50%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Panda Bear</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Sinister Grift</span></span><span class="tnd_score"><b>9</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/horsegirl-phonetics-on-and-on-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/dtUZvm_oWIY/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Horsegirl</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Phonetics On and On</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/the-weeknd-hurry-up-tomorrow-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/xhyMhe9XB-M/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">The Weeknd</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Hurry Up Tomorrow</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/cameron-winter-heavy-metal-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/mNLFMlmDQKk/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Cameron Winter</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Heavy Metal (2024)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/fka-twigs-eusexua-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/kZlx82zFYgM/mqdefault.jpg" style="--tnd-portrait-x: 90%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">FKA twigs</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">EUSEXUA</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/prostitute-attempted-martyr-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/W1mOyRtRa3I/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Prostitute</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Attempted Martyr (2024)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/bad-bunny-debi-tirar-mas-fotos-album-review-2/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/vxsGSpBQQfg/mqdefault.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Bad Bunny</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">DeBÍ TiRAR MáS FOToS</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/mac-miller-balloonerism-album-review/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/nsl0G0QkoiQ/mqdefault.jpg" style="--tnd-portrait-x: 80%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Mac Miller</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Balloonerism</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://theneedledrop.com/album-reviews/ethel-cain-perverts/" class="tnd_loved__album"><span class="tnd_loved__pic is-wide"><img alt="" loading="lazy" src="https://i.ytimg.com/vi/VG022d0Zz3g/mqdefault.jpg" style="--tnd-portrait-x: 60%;"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ethel Cain</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Perverts (EP)</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a></p><h3 id="austens-loved-albums"><strong>austen's Loved Albums</strong></h3><p class="tnd_loved"><a href="https://www.auste.net/tnd-lists/2025" class="tnd_loved__line">HER FULL 2025 LIST</a><a href="https://miffle.bandcamp.com/album/goodbye-world" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://f4.bcbits.com/img/a2913076047_4.jpg"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">miffle</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">goodbye, world!</span></span><span class="tnd_score"><b>8</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://surfgangrecords.bandcamp.com/album/hunched-jack-mixtape" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1761646616523-AQIUFOUUB6VQKVV0O9JN/a2033484653_10.jpg?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">jackzebra</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Hunched Jack Mixtape</span></span></a><a href="https://www.qobuz.com/us-en/album/willoughby-tucker-ill-always-love-you-ethel-cain/nocdond4dkdob" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1754730057344-3HZWAJ12WXU6RCQWJWQL/78f234b2ecbce68a674e90d4f36cb392.1000x1000x1.png?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Ethel Cain</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Willoughby Tucker, I'll Always Love You</span></span><span class="tnd_score"><b>7</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://boomkat.com/products/birthing-1ed4584f-e4c8-4bb8-b7d7-df26407d7eb7" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1797988798988-T2VCA0G0S19SXH5ELF82/birthingcover.jpg?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Swans</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Birthing</span></span><span class="tnd_score"><b>7</b> <span class="tnd_sr"> out of 10</span></span></a><a href="https://janeremover.bandcamp.com/album/revengeseekerz" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1783925191425-BFA5AK0D4PWZJXRKPZAB/a3554352334_101.jpg?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Jane Remover</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Revengeseekerz / Indie rock / ♡ / Ghostholding</span></span></a><a href="https://losthuthanaka.bandcamp.com/album/los-thuthanaka-2" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1775270607501-I0C4022TPE2NG2P6L4GS/a4178418448_10.jpg?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Los Thuthanaka</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Los Thuthanaka</span></span></a><a href="https://erstwhilerecords.bandcamp.com/album/sheer-hellish-miasma-ii" class="tnd_loved__album"><span class="tnd_loved__pic"><img alt="" loading="lazy" src="https://images.squarespace-cdn.com/content/v1/5cf569e41b3c8d0001e37281/1756534795630-I3BGKLPJZMEK52KDMN98/a2412527804_16.jpg?format=300w"></span><span class="tnd_loved__text"><span class="tnd_kicker tnd_kicker--name">Kevin Drumm</span><span class="tnd_sr"> - </span><span class="tnd_loved__title">Sheer Hellish Miasma II</span></span></a></p><h3 id="anthony%E2%80%99s-2025-playlist"><strong>Anthony’s 2025 Playlist</strong></h3>
 <!--kg-card-begin: html-->
-<iframe allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" frameborder="0" height="450" style="width:100%;max-width:660px;overflow:hidden;border-radius:10px;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/playlist/my-fav-singles-of-2025/pl.u-ayeZTygbKDy"></iframe>
+<iframe allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" frameborder="0" height="450" style="width:100%;max-width:660px;overflow:hidden;border-radius:10px;" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation" src="https://embed.music.apple.com/us/playlist/my-fav-singles-of-2025/pl.u-ayeZTygbKDy" loading="lazy"></iframe>
 <!--kg-card-end: html-->
 <div class="kg-card kg-button-card kg-align-center"><a href="https://theneedledrop.com/loved-list/2024" class="kg-btn kg-btn-accent">Loved List 2024</a></div>
+            
                                                     </div>
                                                 </div>
 
@@ -991,6 +1059,10 @@ Mon Laferte - FEMME">
 
                                             <nav class="tnd_card tnd_next" aria-label="Keep reading">
     <h2 class="tnd_card__title">Keep reading</h2>
+    
+
+
+
     <a class="tnd_row" href="/news/bad-bunny-drops-video-for-new-track-pitorro-de-coco/">
         <img loading="lazy" src="/content/images/size/w320/2024/12/Screenshot-2024-12-31-3.43.35-PM.png" alt="" width="76" height="76">
         <span class="tnd_row__text"><span class="tnd_kicker">Previous</span><span class="tnd_row__title">Bad Bunny drops video for latest track, ‘PIToRRO DE COCO’</span></span>
@@ -1047,7 +1119,9 @@ Mon Laferte - FEMME">
             <section class="widget_block tnd_card tnd_featured">
                 <h2 class="tnd_card__title">Featured</h2>
                         <a class="tnd_lead" href="/sleeper-hit-support-group-dance-with-me-by-bruno-mars/">
-                            <img loading="lazy" src="/content/images/size/w600/2026/12/NEW-Sleeper-Hit--1--3.jpg" alt="" width="600" height="338">
+                                <img loading="lazy" src="/content/images/size/w600/format/webp/2026/12/NEW-Sleeper-Hit--1--3.jpg" srcset="/content/images/size/w320/format/webp/2026/12/NEW-Sleeper-Hit--1--3.jpg 320w,
+    /content/images/size/w400/format/webp/2026/12/NEW-Sleeper-Hit--1--3.jpg 400w,
+    /content/images/size/w600/format/webp/2026/12/NEW-Sleeper-Hit--1--3.jpg 600w" sizes="(min-width: 1041px) and (max-width: 1500px) 400px, 600px" alt="" width="600" height="338">
                             <span class="tnd_lead__text">
                                 <span class="tnd_kicker">Editorial, Dec 28</span>
                                 <span class="tnd_lead__title">Sleeper Hit Support Group: "Dance With Me" by Bruno Mars</span>
@@ -1074,22 +1148,295 @@ Mon Laferte - FEMME">
                     <a class="tnd_row" href="/album-reviews/slayyyter-wort-man-in-america-album-review-kccm82uf80y/">
                         <img loading="lazy" src="https://scribe-automation.dylan-fef.workers.dev/thumbnail/kccm82uF80Y/ghost.jpg?width=320" alt="" width="76" height="76">
                         <span class="tnd_row__text"><span class="tnd_kicker tnd_kicker--name">Slayyyter</span><span class="tnd_row__title" data-artist-title="">wor$t man in america</span></span>
-                        <span class="tnd_score"><b>7</b><span class="tnd_sr"> out of 10</span></span>
+                        <span class="tnd_score">    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <b>7<span class="tnd_sr"> out of 10</span></b>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+<span class="tnd_sr"> out of 10</span></span>
                     </a>
                     <a class="tnd_row" href="/album-reviews/don-toliver-nitrous-album-review-ihp5spwwzym/">
                         <img loading="lazy" src="https://scribe-automation.dylan-fef.workers.dev/thumbnail/IHP5SPWwzyM/ghost.jpg?width=320" alt="" width="76" height="76">
                         <span class="tnd_row__text"><span class="tnd_kicker tnd_kicker--name">Don Toliver</span><span class="tnd_row__title" data-artist-title="">NITROUS</span></span>
-                        <span class="tnd_score"><b>4</b><span class="tnd_sr"> out of 10</span></span>
+                        <span class="tnd_score">    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <b>4<span class="tnd_sr"> out of 10</span></b>
+    
+    
+    
+    
+    
+<span class="tnd_sr"> out of 10</span></span>
                     </a>
                     <a class="tnd_row" href="/album-reviews/king-gizzard-the-lizard-wizard-entropy-album-review-jwwtj2iipfo/">
                         <img loading="lazy" src="https://scribe-automation.dylan-fef.workers.dev/thumbnail/JwWtJ2IIPFo/ghost.jpg?width=320" alt="" width="76" height="76">
                         <span class="tnd_row__text"><span class="tnd_kicker tnd_kicker--name">King Gizzard &amp; The Lizard Wizard</span><span class="tnd_row__title" data-artist-title="">Entropy</span></span>
-                        <span class="tnd_score"><b>5</b><span class="tnd_sr"> out of 10</span></span>
+                        <span class="tnd_score">    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <b>5<span class="tnd_sr"> out of 10</span></b>
+    
+    
+    
+    
+    
+    
+<span class="tnd_sr"> out of 10</span></span>
                     </a>
                     <a class="tnd_row" href="/album-reviews/molly-santana-black-punk-album-review-eodqbzus_hi/">
                         <img loading="lazy" src="https://scribe-automation.dylan-fef.workers.dev/thumbnail/eodqBzuS_HI/ghost.jpg?width=320" alt="" width="76" height="76">
                         <span class="tnd_row__text"><span class="tnd_kicker tnd_kicker--name">Molly Santana</span><span class="tnd_row__title" data-artist-title="">Black Punk</span></span>
-                        <span class="tnd_score"><b>5</b><span class="tnd_sr"> out of 10</span></span>
+                        <span class="tnd_score">    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <b>5<span class="tnd_sr"> out of 10</span></b>
+    
+    
+    
+    
+    
+    
+<span class="tnd_sr"> out of 10</span></span>
                     </a>
             </section>
 
@@ -1148,50 +1495,52 @@ Mon Laferte - FEMME">
     </div>
     
     <footer id="xoxo_fn_footer" class="tnd_footer">
-    <div class="container">
-        <div class="tnd_footer__in">
-            <div class="tnd_footer__main">
-                <a class="tnd_footer__logo" href="https://theneedledrop.com"><img loading="lazy" src="/assets/images/tnd-logo-wide.svg?v=RT0z_cnK6DhK63PV" alt="The Needle Drop" width="3736" height="320"></a>
-                <p>Home of the internet's busiest music nerd. Get new reviews and news by email.</p>
+    <div class="tnd_footer__in">
+        <div class="tnd_footer__brand">
+            <a class="tnd_footer__logo" href="https://theneedledrop.com">
+                <img loading="lazy" src="/assets/images/tnd-face.webp?v=QV4jX-tjMVoJK9MV" alt="" width="129" height="160">
+                <img loading="lazy" src="/assets/images/tnd-logo-wide.svg?v=RT0z_cnK6DhK63PV" alt="The Needle Drop" width="3736" height="320">
+            </a>
+            <nav class="tnd_footer__read" aria-label="Read">
+                    
+                    <a href="/news/">News</a>
+                    <a href="/album-reviews/">Reviews</a>
+                    <a href="/interviews/">Interviews</a>
+                    <a href="/editorial/">Editorial</a>
+                    <a href="/opinion/">Opinion</a>
+                    <a href="/loved-list/2026/">Loved List</a>
+                    <a href="https://melondy.com/">Stats</a>
+            </nav>
+        </div>
 
+                <div class="tnd_footer__join">
                         <form class="tnd_footer__form" data-portal="signup">
                             <input type="email" placeholder="Your email" aria-label="Subscribe to The Needle Drop" autocomplete="email" required="" data-members-email="">
-                            <button type="submit">Subscribe</button>
+                            <button type="submit">Subscribe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></button>
                         </form>
-
-                                    <a class="tnd_adfree" href="#/portal/signup">
-                                        <img loading="lazy" src="/assets/images/tnd-face.webp?v=QV4jX-tjMVoJK9MV" alt="" width="129" height="160">
-                                        <span><strong>Go ad-free for $2.99 a month</strong>No ads, and you support the writers.</span>
-                                    </a>
-            </div>
-
-            <nav class="tnd_footer__links" aria-label="Footer">
-                <div>
-                    <h2>Read</h2>
-                    <ul>
-                            
-                            <li><a href="/news/">News</a></li>
-                            <li><a href="/album-reviews/">Reviews</a></li>
-                            <li><a href="/interviews/">Interviews</a></li>
-                            <li><a href="/editorial/">Editorial</a></li>
-                            <li><a href="/opinion/">Opinion</a></li>
-                            <li><a href="/loved-list/2026/">Loved List</a></li>
-                            <li><a href="https://melondy.com/">Stats</a></li>
-                    </ul>
+                                <a class="tnd_adfree" href="#/portal/signup">
+                                    <strong>Go ad-free</strong>
+                                    <span>$2.99/month <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"></path></svg></span>
+                                </a>
                 </div>
-                <div>
-                    <h2>The site</h2>
-                    <ul>
-                            <li><a href="#/portal/">Sign up</a></li>
-                            <li><a href="/about/">About This Site</a></li>
-                            <li><a href="/contact/">Contact</a></li>
-                            <li><a href="/privacy/">Privacy</a></li>
-                            <li><a href="https://lg.media/">Advertise With Us</a></li>
-                        <li><a href="#/portal/signin" data-portal="signin">Sign in</a></li>
-                    </ul>
-                    <div class="tnd_footer__social"><ul>
+
+        <details class="tnd_footer__site">
+            <summary>The site</summary>
+            <nav aria-label="The site">
+                    <a href="#/portal/">Sign up</a>
+                    <a href="/about/">About This Site</a>
+                    <a href="/contact/">Contact</a>
+                    <a href="/privacy/">Privacy</a>
+                    <a href="https://lg.media/">Advertise With Us</a>
+                <a href="#/portal/signin" data-portal="signin">Sign in</a>
+            </nav>
+        </details>
+
+        <div class="tnd_footer__base">
+            <p class="tnd_footer__legal">© 2027 The Needle Drop. Part of <a href="https://lg.media" target="_blank" rel="noopener">LG Media</a>. Hosted on <a href="https://m.do.co/c/3d89eb93a3d7" target="_blank" rel="noopener">DigitalOcean</a>.</p>
+            <div class="tnd_footer__social"><ul>
     <li>
-        <a href="https://www.twitter.com/@theneedledrop" target="_blank" rel="noopener">
+        <a href="https://www.twitter.com/@theneedledrop" aria-label="X" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" width="24px" height="24px" viewBox="0 0 24 24" style="enable-background:new 0 0 24 24;" xml:space="preserve" class="fn__svg replaced-svg">
                                         
 <path d="M14.095479,10.316482L22.286354,1h-1.940718l-7.115352,8.087682L7.551414,1H1l8.589488,12.231093L1,23h1.940717  l7.509372-8.542861L16.448587,23H23L14.095479,10.316482z M11.436522,13.338465l-0.871624-1.218704l-6.924311-9.68815h2.981339  l5.58978,7.82155l0.867949,1.218704l7.26506,10.166271h-2.981339L11.436522,13.338465z"></path>
@@ -1201,7 +1550,7 @@ Mon Laferte - FEMME">
         </a>
     </li>
     <li>
-        <a href="https://www.instagram.com/theneedledropnews/" target="_blank" rel="noopener">
+        <a href="https://www.instagram.com/theneedledropnews/" aria-label="Instagram" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M1218 5109 c-167 -20 -364 -85 -514 -170 -388 -223 -644 -611 -693 -1052 -15 -133 -15 -2521 0 -2654 71 -643 579 -1151 1222 -1222 133 -15 2521 -15 2654 0 643 71 1151 579 1222 1222 15 133 15 2521 0 2654 -71 643 -579 1151 -1222 1222 -118 13 -2554 13 -2669 0z m2892 -671 c150 -45 265 -177 290 -334 30 -185 -83 -378 -261 -445 -152 -58 -333 -17 -443 101 -231 247 -88 646 249 693 40 5 121 -2 165 -15z m-1366 -493 c309 -41 577 -174 802 -399 550 -550 550 -1422 0 -1972 -550 -550 -1422 -550 -1972 0 -550 550 -550 1422 0 1972 315 314 734 457 1170 399z">
@@ -1214,7 +1563,7 @@ Mon Laferte - FEMME">
                                     </svg>        </a>
     </li>
     <li>
-        <a href="https://www.facebook.com/theneedledrop/" target="_blank" rel="noopener">
+        <a href="https://www.facebook.com/theneedledrop/" aria-label="Facebook" target="_blank" rel="noopener">
             <svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000" preserveAspectRatio="xMidYMid meet" class="fn__svg replaced-svg">
                                         <g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)" stroke="none">
                                             <path d="M2960 5104 c-394 -57 -704 -271 -868 -599 -118 -238 -142 -383 -142 -876 l0 -349 -339 0 c-188 0 -351 -4 -364 -9 -14 -6 -35 -20 -46 -32 -21 -22 -21 -29 -21 -483 0 -422 2 -463 18 -482 34 -43 47 -44 406 -44 l346 0 0 -1080 0 -1080 29 -32 29 -33 466 -3 c411 -2 470 -1 497 13 62 32 59 -18 59 1150 l0 1065 400 0 c288 0 406 3 425 12 55 25 55 29 55 517 l0 451 -29 32 -29 33 -412 3 -411 3 3 323 3 322 30 59 c33 64 88 107 162 127 21 6 169 12 328 14 160 3 301 7 313 10 13 3 35 17 48 31 l24 26 0 432 c0 424 0 432 -21 454 -11 12 -32 26 -46 32 -40 15 -801 9 -913 -7z">
@@ -1223,10 +1572,6 @@ Mon Laferte - FEMME">
                                     </svg>        </a>
     </li>
 </ul></div>
-                </div>
-            </nav>
-
-            <p class="tnd_footer__legal">© 2027 The Needle Drop. Part of <a href="https://lg.media" target="_blank" rel="noopener">LG Media</a>. Hosted on <a href="https://m.do.co/c/3d89eb93a3d7" target="_blank" rel="noopener">DigitalOcean</a>.</p>
         </div>
     </div>
 </footer>
@@ -1237,7 +1582,8 @@ Mon Laferte - FEMME">
 <!--================= Scroll to Top End =================-->
 
 
-<script defer="" src="/assets/js/bundle.js?v=FVMsNDDF1-fkfSUt"></script>
+    <script defer="" src="/assets/js/card.js?v=VLMh_wKhZb1P2Udr"></script>
+<script defer="" src="/assets/js/bundle.js?v=c37gU0zIpglECMnj" data-isotope="/assets/js/isotope.js?v=qTHlr1YbHw769s25"></script>
 
 <script data-cfasync="false" async="" src="//cdn.intergient.com/ramp_core.js"></script>
 
@@ -1306,4 +1652,4 @@ Mon Laferte - FEMME">
 
 
 
-<iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="161427220515228" width="0" height="0" src="about:blank" name="__pb_locator__" style="display: none; height: 0px; width: 0px; border: 0px;"></iframe><div id="adBanner" class="adLeaderboard adBanner leaderboard_ad" style="background-color: transparent; height: 10px; width: 10px; position: fixed; bottom: -100px; left: -100px;">&nbsp;</div><iframe id="pw_user_data" src="https://cdn.intergient.com/pageos/V.20261228.1/iframe/iframe.html" style="display: none; height: 0px; width: 0px; position: fixed; bottom: -99999px;"></iframe><iframe name="googlefcPresent" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="__tcfapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe src="https://gum.criteo.com/syncframe?origin=publishertagids&amp;topUrl=theneedledrop.com&amp;gdpr=0&amp;gdpr_consent=#{&quot;bundle&quot;:{&quot;origin&quot;:0},&quot;optout&quot;:{&quot;value&quot;:false,&quot;origin&quot;:0},&quot;tld&quot;:&quot;theneedledrop.com&quot;,&quot;topUrl&quot;:&quot;theneedledrop.com&quot;,&quot;version&quot;:111587,&quot;origin&quot;:&quot;publishertagids&quot;,&quot;requestId&quot;:&quot;0.33548088774563545&quot;}" width="0" height="0" frameborder="0" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1" title="Criteo GUM iframe" style="border-width: 0px; margin: 0px; display: none;"></iframe><div class="bets-ads advertisement-300x600 center-ad ads120_600 channel_ad_2016" style="width: 1px; height: 1px; position: absolute; left: -10000px; top: -10007px;"></div><script src="https://script-api.ccgateway.net/1/userId" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/launcher/2/user.js" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/launcher/6/api.js" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/setUser?parent=5bb3e20859&amp;site=theneedledrop.com&amp;ccuid=61ed098e-b7d0-4784-9f2b-69d0a89623eb&amp;ccsid=8d926498-fdad-475c-bd2e-e8adfac12c2e" type="text/javascript" async=""></script><script src="https://script-api.ccgateway.net/script/bundle?id=theneedledrop.com&amp;parentId=5bb3e20859" type="text/javascript" async=""></script><script src="https://a.ad.gt/api/v1/u/matches/403?_it=amazon"></script></body></html>
+<iframe marginwidth="0" marginheight="0" scrolling="no" frameborder="0" id="188a6f6fc6bb058" width="0" height="0" src="about:blank" name="__pb_locator__" style="display: none; height: 0px; width: 0px; border: 0px;"></iframe><iframe name="googlefcPresent" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><div id="adBanner" class="adLeaderboard adBanner leaderboard_ad" style="background-color: transparent; height: 10px; width: 10px; position: fixed; bottom: -100px; left: -100px;">&nbsp;</div><iframe id="pw_user_data" src="https://cdn.intergient.com/pageos/V.20261228.1/iframe/iframe.html" style="display: none; height: 0px; width: 0px; position: fixed; bottom: -99999px;"></iframe><iframe name="__tcfapiLocator" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcInactive" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><iframe name="googlefcLoaded" src="about:blank" style="display: none; width: 0px; height: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; z-index: -1000; left: -1000px; top: -1000px;"></iframe><div class="adsense_box01 adBlock_9 inner-ad cmAdCentered tablebordersponsor" style="width: 1px; height: 1px; position: absolute; left: -10000px; top: -10005px;"></div><iframe src="https://gum.criteo.com/syncframe?origin=publishertagids&amp;topUrl=theneedledrop.com&amp;gdpr=0&amp;gdpr_consent=#{&quot;bundle&quot;:{&quot;origin&quot;:0},&quot;optout&quot;:{&quot;value&quot;:false,&quot;origin&quot;:0},&quot;tld&quot;:&quot;theneedledrop.com&quot;,&quot;topUrl&quot;:&quot;theneedledrop.com&quot;,&quot;version&quot;:111587,&quot;origin&quot;:&quot;publishertagids&quot;,&quot;requestId&quot;:&quot;0.41296854603207944&quot;}" width="0" height="0" frameborder="0" sandbox="allow-scripts allow-same-origin" aria-hidden="true" tabindex="-1" title="Criteo GUM iframe" style="border-width: 0px; margin: 0px; display: none;"></iframe></body></html>
